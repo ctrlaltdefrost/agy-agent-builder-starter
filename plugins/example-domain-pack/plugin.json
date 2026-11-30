@@ -1,0 +1,23 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "example-domain-pack",
+  "displayName": "Example Domain Specialist Pack",
+  "version": "1.0.0",
+  "description": "Starter template domain pack demonstrating a clean read-only specialist agent. Replace or add your own domain packs.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Agent Builder Starter"
+  },
+  "license": "MIT",
+  "keywords": [
+    "example",
+    "architecture",
+    "audit",
+    "template",
+    "antigravity"
+  ],
+  "suggestedPrompts": [
+    "Audit this repository's module boundaries, layering, and dependency health",
+    "Identify architectural coupling risks and propose decoupled module seams"
+  ]
+}

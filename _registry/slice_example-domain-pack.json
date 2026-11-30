@@ -1,0 +1,22 @@
+{
+  "slice": "example-domain-pack",
+  "owner": "example-domain-pack",
+  "packs": [
+    "example-domain-pack"
+  ],
+  "agents": [
+    {
+      "agent_name": "codebase-architecture-auditor",
+      "pack": "example-domain-pack",
+      "model": "flash",
+      "description": "Audits repository architecture, module boundaries, and code quality.",
+      "covered_skill_ids": [
+        "codebase-architecture-audit"
+      ],
+      "agent_path": "plugins/example-domain-pack/agents/codebase-architecture-auditor.md",
+      "backing_paths": [
+        "_inventory/skills_and_agents_census.example.json"
+      ]
+    }
+  ]
+}

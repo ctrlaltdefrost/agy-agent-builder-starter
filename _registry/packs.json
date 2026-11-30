@@ -1,0 +1,13 @@
+{
+  "router_pack": "core-router",
+  "packs": [
+    {
+      "pack": "core-router",
+      "domain_summary": "Core Meta, Customization Architect & Multi-Agent Conductors"
+    },
+    {
+      "pack": "example-domain-pack",
+      "domain_summary": "Example Domain Pack (Replace or Add Your Own Packs)"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "slice": "core-router",
+  "owner": "core-router",
+  "packs": [
+    "core-router"
+  ],
+  "agents": [
+    {
+      "agent_name": "agy-customization-architect",
+      "pack": "core-router",
+      "model": "pro",
+      "description": "Designs, validates, and debugs Antigravity plugins, agents, and rules.",
+      "covered_skill_ids": [],
+      "agent_path": "plugins/core-router/agents/agy-customization-architect.md",
+      "backing_paths": [
+        "_scripts/validate_all.py",
+        "_scripts/merge_and_finalize.py",
+        "_scripts/mount_agent_library.py",
+        "_registry/packs.json"
+      ]
+    },
+    {
+      "agent_name": "multi-agent-workflow-conductor",
+      "pack": "core-router",
+      "model": "pro",
+      "description": "Orchestrates parallel specialist subagents, workflows, and swarms.",
+      "covered_skill_ids": [],
+      "agent_path": "plugins/core-router/agents/multi-agent-workflow-conductor.md",
+      "backing_paths": [
+        "_registry/agent_catalog.json",
+        "_registry/routing_matrix.md",
+        "plugins/core-router/rules/AGENTS.md"
+      ]
+    },
+    {
+      "agent_name": "skill-to-agent-ingestor",
+      "pack": "core-router",
+      "model": "pro",
+      "description": "Converts GitHub skill links or tutorial videos into specialist agents.",
+      "covered_skill_ids": [],
+      "agent_path": "plugins/core-router/agents/skill-to-agent-ingestor.md",
+      "backing_paths": [
+        "_scripts/ingest_source.py",
+        "_scripts/register_agent.py",
+        "_scripts/validate_all.py",
+        "_registry/agent_catalog.json",
+        "_registry/packs.json"
+      ]
+    }
+  ],
+  "accounted_non_standalone_skills": [
+    {
+      "skill_id": "legacy-deprecated-skill",
+      "lifecycle_status": "deprecated_or_merged",
+      "canonical_path": "",
+      "disposition": "superseded_example_skill",
+      "target_skill_or_agent": "codebase-architecture-auditor",
+      "reason": "Example deprecated skill superseded by an active specialist subagent."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+# Local config backups (contains mode-0600 config.json snapshots)
+_backups/
+
+# Local machine census outputs (may contain local home-directory paths)
+_inventory/skills_and_agents_census.json
+_inventory/skills_and_agents_census.md
+!_inventory/skills_and_agents_census.example.json
+
+# Staged external sources and temporary clone / download / frame scratch workspace
+_vault/sources/
+_vault/tmp/
+
+# Python & macOS artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store

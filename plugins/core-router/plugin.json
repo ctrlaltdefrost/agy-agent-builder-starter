@@ -1,0 +1,24 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "core-router",
+  "displayName": "Core Agent-First Router & Meta Conductors",
+  "version": "1.0.0",
+  "description": "Always-on Agent-First routing rule (rules/AGENTS.md) plus meta-architect, workflow conductor, and skill-to-agent ingestion specialists.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Agent Builder Starter"
+  },
+  "license": "MIT",
+  "keywords": [
+    "router",
+    "orchestration",
+    "agents",
+    "workflows",
+    "antigravity"
+  ],
+  "suggestedPrompts": [
+    "Audit active Antigravity plugin packs and customization token budget headroom",
+    "Coordinate a multi-domain workflow across specialist subagents in parallel",
+    "Ingest a GitHub skill link or video tutorial into a validated specialist agent"
+  ]
+}

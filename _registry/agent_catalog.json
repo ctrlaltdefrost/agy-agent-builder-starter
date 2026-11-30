@@ -1,0 +1,130 @@
+{
+  "generated_at": "2026-11-30T15:50:13.773733+00:00",
+  "version": "1.0.0",
+  "router_pack": "core-router",
+  "census_source": "_inventory/skills_and_agents_census.example.json",
+  "summary": {
+    "total_packs": 2,
+    "enabled_packs_by_default": 2,
+    "disabled_packs_by_default": 0,
+    "total_agents": 4,
+    "active_agents_by_default": 4,
+    "disabled_agents_by_default": 0,
+    "total_census_skills": 2,
+    "skills_accounted": 2,
+    "skills_with_dedicated_specialist_agent": 1,
+    "skills_deprecated_or_ide_internal": 1
+  },
+  "packs": [
+    {
+      "pack": "core-router",
+      "display_name": "Core Agent-First Router & Meta Conductors",
+      "domain_summary": "Core Meta, Customization Architect & Multi-Agent Conductors",
+      "disabled_by_default": false,
+      "agent_count": 3,
+      "agents": [
+        "agy-customization-architect",
+        "multi-agent-workflow-conductor",
+        "skill-to-agent-ingestor"
+      ]
+    },
+    {
+      "pack": "example-domain-pack",
+      "display_name": "Example Domain Specialist Pack",
+      "domain_summary": "Example Domain Pack (Replace or Add Your Own Packs)",
+      "disabled_by_default": false,
+      "agent_count": 1,
+      "agents": [
+        "codebase-architecture-auditor"
+      ]
+    }
+  ],
+  "agents": [
+    {
+      "agent_name": "agy-customization-architect",
+      "pack": "core-router",
+      "disabled_by_default": false,
+      "model": "pro",
+      "description": "Designs, validates, and debugs Antigravity plugins, agents, and rules.",
+      "covered_skill_ids": [],
+      "agent_path": "plugins/core-router/agents/agy-customization-architect.md",
+      "backing_paths": [
+        "_scripts/validate_all.py",
+        "_scripts/merge_and_finalize.py",
+        "_scripts/mount_agent_library.py",
+        "_registry/packs.json"
+      ]
+    },
+    {
+      "agent_name": "multi-agent-workflow-conductor",
+      "pack": "core-router",
+      "disabled_by_default": false,
+      "model": "pro",
+      "description": "Orchestrates parallel specialist subagents, workflows, and swarms.",
+      "covered_skill_ids": [],
+      "agent_path": "plugins/core-router/agents/multi-agent-workflow-conductor.md",
+      "backing_paths": [
+        "_registry/agent_catalog.json",
+        "_registry/routing_matrix.md",
+        "plugins/core-router/rules/AGENTS.md"
+      ]
+    },
+    {
+      "agent_name": "skill-to-agent-ingestor",
+      "pack": "core-router",
+      "disabled_by_default": false,
+      "model": "pro",
+      "description": "Converts GitHub skill links or tutorial videos into specialist agents.",
+      "covered_skill_ids": [],
+      "agent_path": "plugins/core-router/agents/skill-to-agent-ingestor.md",
+      "backing_paths": [
+        "_scripts/ingest_source.py",
+        "_scripts/register_agent.py",
+        "_scripts/validate_all.py",
+        "_registry/agent_catalog.json",
+        "_registry/packs.json"
+      ]
+    },
+    {
+      "agent_name": "codebase-architecture-auditor",
+      "pack": "example-domain-pack",
+      "disabled_by_default": false,
+      "model": "flash",
+      "description": "Audits repository architecture, module boundaries, and code quality.",
+      "covered_skill_ids": [
+        "codebase-architecture-audit"
+      ],
+      "agent_path": "plugins/example-domain-pack/agents/codebase-architecture-auditor.md",
+      "backing_paths": [
+        "_inventory/skills_and_agents_census.example.json"
+      ]
+    }
+  ],
+  "accounted_non_standalone_skills": [
+    {
+      "skill_id": "legacy-deprecated-skill",
+      "lifecycle_status": "deprecated_or_merged",
+      "canonical_path": "",
+      "disposition": "superseded_example_skill",
+      "target_skill_or_agent": "codebase-architecture-auditor",
+      "reason": "Example deprecated skill superseded by an active specialist subagent."
+    }
+  ],
+  "skill_to_agents": {
+    "codebase-architecture-audit": [
+      {
+        "type": "specialist_agent",
+        "agent_name": "codebase-architecture-auditor",
+        "pack": "example-domain-pack",
+        "model": "flash"
+      }
+    ],
+    "legacy-deprecated-skill": [
+      {
+        "type": "superseded_example_skill",
+        "lifecycle_status": "deprecated_or_merged",
+        "target": "codebase-architecture-auditor"
+      }
+    ]
+  }
+}
